@@ -1,0 +1,35 @@
+name: 후속 작업
+description: PR이나 리뷰에서 미룬 지적을 후속 이슈로 남깁니다.
+title: "[후속] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        헤딩(항목 이름)을 바꾸거나 지우지 마세요. 사람과 에이전트 모두 같습니다.
+        해당 없는 항목은 비워 두지 말고 "없음"이라고 적으세요.
+  - type: textarea
+    id: source
+    attributes:
+      label: 출처 PR·리뷰
+      description: PR 번호나 리뷰 댓글 링크를 적어주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: 지적 내용
+    validations:
+      required: true
+  - type: textarea
+    id: deferred-reason
+    attributes:
+      label: 미룬 이유
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      description: 체크리스트로 적어주세요.
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true

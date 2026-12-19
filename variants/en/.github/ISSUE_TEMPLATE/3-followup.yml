@@ -1,0 +1,35 @@
+name: Follow-up
+description: Record a finding deferred from a PR or review as a follow-up issue.
+title: "[Follow-up] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep the headings unchanged; this applies to humans and agents alike.
+        Write "None" for any item that does not apply instead of leaving it empty.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source PR or review
+      description: PR number or review comment link.
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Finding
+    validations:
+      required: true
+  - type: textarea
+    id: deferred-reason
+    attributes:
+      label: Why it was deferred
+  - type: textarea
+    id: done
+    attributes:
+      label: Completion criteria
+      description: Write a checklist.
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true

@@ -1,0 +1,41 @@
+name: Task
+description: Record work that may span several PRs, with its completion criteria.
+title: "[Task] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep the headings unchanged; this applies to humans and agents alike.
+        Write "None" for any item that does not apply instead of leaving it empty.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What becomes possible when this is done.
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Background and decisions
+      description: What is already decided and the constraints to respect.
+  - type: textarea
+    id: done
+    attributes:
+      label: Completion criteria
+      description: Write a checklist whose items are verifiably true or false.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What this will not cover.
+  - type: textarea
+    id: related
+    attributes:
+      label: Related issues and PRs
+      description: "Use the #number format."

@@ -1,0 +1,49 @@
+name: 버그
+description: 나중에 다시 재현할 수 있게 증상과 환경을 남깁니다.
+title: "[버그] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        헤딩(항목 이름)을 바꾸거나 지우지 마세요. 사람과 에이전트 모두 같습니다.
+        해당 없는 항목은 비워 두지 말고 "없음"이라고 적으세요.
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 증상
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 재현 단계
+      placeholder: |
+        1. 커밋 `...`에서 ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대 결과
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 실제 결과
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 환경·버전
+      description: 커밋 SHA, OS, 런타임 버전을 적어주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 로그
+      description: 관련 로그나 오류 메시지를 붙여 넣어주세요.
+      render: shell

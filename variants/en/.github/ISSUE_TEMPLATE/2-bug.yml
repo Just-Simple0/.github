@@ -1,0 +1,49 @@
+name: Bug
+description: Record the symptom and environment so it can be reproduced later.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep the headings unchanged; this applies to humans and agents alike.
+        Write "None" for any item that does not apply instead of leaving it empty.
+  - type: textarea
+    id: symptom
+    attributes:
+      label: Symptom
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. At commit `...`, ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and version
+      description: Commit SHA, OS, runtime versions.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste relevant logs or error messages.
+      render: shell
