@@ -72,3 +72,4 @@
 - PR: `type(scope): 요약 (#이슈번호)`, type은 feat, fix, docs, test, refactor, perf, ci, chore.
 - 이슈 접두: `[작업] `, `[버그] `, `[후속] ` (EN: `[Task] `, `[Bug] `, `[Follow-up] `).
 - 완료 조건을 모두 충족할 때만 `Closes #N`, 아니면 `Refs #N`.
+- 이 제목 규칙은 `Just-Simple0` 저장소에만 적용합니다. 다른 사람 저장소에서는 그 저장소의 CONTRIBUTING·템플릿·최근 병합된 PR과 이슈의 제목 형식을 따르고, `[작업] ` 같은 접두사나 이 형식을 가져가지 않습니다.
