@@ -1,4 +1,4 @@
-name: 작업
+name: 작업 요청
 description: 여러 PR로 나뉠 수 있는 작업과 완료 조건을 기록합니다.
 title: "[작업] "
 body:
